@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "name": "Avengers",
+      "language": "English",
+      "genre": "Action",
+      "duration": 150
+    },
+    {
+      "name": "KGF",
+      "language": "Hindi",
+      "genre": "Action",
+      "duration": 170
+    },
+    {
+      "name": "3 Idiots",
+      "language": "Hindi",
+      "genre": "Comedy",
+      "duration": 160
+    }
+  ]
+}

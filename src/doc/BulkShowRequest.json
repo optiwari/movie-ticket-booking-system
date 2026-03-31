@@ -1,0 +1,19 @@
+{
+  "movieId": 1,
+  "screenId": 1,
+  "showDate": "2026-04-01",
+  "shows": [
+    {
+      "showTime": "10:00",
+      "price": 150
+    },
+    {
+      "showTime": "14:00",
+      "price": 200
+    },
+    {
+      "showTime": "18:00",
+      "price": 250
+    }
+  ]
+}
